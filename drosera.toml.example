@@ -1,0 +1,17 @@
+ethereum_rpc = "https://ethereum-rpc.publicnode.com"
+drosera_rpc = "https://relay.ethereum.drosera.io"
+eth_chain_id = 1
+drosera_address = "0x01C344b8406c3237a6b9dbd06ef2832142866d87"
+
+[traps]
+
+[traps.sat1_hook_bonding_curve_integrity_trap]
+path = "out/Sat1HookBondingCurveIntegrityTrap.sol/Sat1HookBondingCurveIntegrityTrap.json"
+response_contract = ""
+response_function = "handleSat1HookRisk((bytes32,bytes32,address,uint256,bytes32,uint8,(uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,uint256,bool,bool,bool,bool),bytes))"
+cooldown_period_blocks = 5
+block_sample_size = 3 # Must equal Sat1HookBondingCurveIntegrityTrap.REQUIRED_SAMPLES.
+min_number_of_operators = 3
+max_number_of_operators = 7
+private_trap = false
+whitelist = []
